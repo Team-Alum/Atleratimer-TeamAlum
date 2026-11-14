@@ -2,7 +2,7 @@ import React, { memo, useEffect } from 'react';
 import { useTimerState, useTimerActions } from '../../context/useTimer';
 import { useAuth } from '../../context/useAuth';
 import MusicBar from '../../music/MusicBar';
-import { Timer, Sliders, Palette, Settings, Sprout, Hourglass, X } from 'lucide-react';
+import { Timer, Sliders, Palette, Settings, Sprout, X } from 'lucide-react';
 
 function Sidebar({ isOpen, onClose }) {
   const { activeView } = useTimerState();
@@ -44,7 +44,25 @@ function Sidebar({ isOpen, onClose }) {
         {/* Brand */}
         <div className="sidebar-brand">
           <div className="brand-icon-box">
-            <Hourglass size={22} strokeWidth={2.2} />
+            {/* The two marks are stacked in the same box and swapped with the
+                theme, so the tile never reflows and one is always hidden. */}
+            <img
+              className="brand-mark brand-mark--light"
+              src="/brand/atlera-mark-light.png"
+              alt=""
+              width="42"
+              height="42"
+              decoding="async"
+            />
+            <img
+              className="brand-mark brand-mark--dark"
+              src="/brand/atlera-mark-dark.png"
+              alt=""
+              aria-hidden="true"
+              width="42"
+              height="42"
+              decoding="async"
+            />
           </div>
           <div>
             <div className="brand-title">Atleratimer</div>

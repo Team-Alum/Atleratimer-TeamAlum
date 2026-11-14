@@ -15,7 +15,7 @@ import {
   Home, Compass, Library, Heart, ListMusic, Plus, Search, X,
   Minimize2, Play, Pause, SkipBack, SkipForward, Shuffle, Repeat, Repeat1,
   Volume2, VolumeX, Sparkles, Loader2, Music2, AlertTriangle, Trash2,
-  Check, ArrowRight, Hourglass, FolderHeart, Link2, Square,
+  Check, ArrowRight, FolderHeart, Link2, Square,
 } from 'lucide-react';
 
 export function ExpandedMusicHome() {
@@ -283,7 +283,16 @@ export function ExpandedMusicHome() {
           {/* Brand header */}
           <div className="atlera-music-brand">
             <div className="atlera-music-brand-icon">
-              <Hourglass size={20} strokeWidth={2.2} />
+              {/* This overlay is always dark, so it always uses the
+                  lightened mark variant. */}
+              <img
+                className="atlera-music-brand-mark"
+                src="/brand/atlera-mark-dark.png"
+                alt=""
+                width="34"
+                height="34"
+                decoding="async"
+              />
             </div>
             <div>
               <div className="atlera-music-brand-title">Atleratimer</div>

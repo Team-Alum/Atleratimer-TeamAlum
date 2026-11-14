@@ -1,10 +1,13 @@
-const CACHE_NAME = 'atlera-timer-v1.2.0';
+const CACHE_NAME = 'atlera-timer-v1.3.0';
 const CORE_ASSETS = [
   '/',
   '/index.html',
   '/manifest.webmanifest',
-  '/favicon.svg',
-  '/icons.svg'
+  '/favicon-32.png',
+  '/icon-192.png',
+  '/icon-512.png',
+  '/brand/atlera-mark-light.png',
+  '/brand/atlera-mark-dark.png'
 ];
 
 self.addEventListener('install', (event) => {

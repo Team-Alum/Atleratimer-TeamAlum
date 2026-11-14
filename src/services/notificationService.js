@@ -26,8 +26,8 @@ class NotificationService {
     if (Notification.permission === 'granted') {
       try {
         const notif = new Notification(title, {
-          icon: '/favicon.svg',
-          badge: '/favicon.svg',
+          icon: '/icon-192.png',
+          badge: '/favicon-32.png',
           silent: false,
           ...options,
         });

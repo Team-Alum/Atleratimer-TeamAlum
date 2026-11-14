@@ -48,16 +48,53 @@
 }
 
 .brand-icon-box {
+  position: relative;
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background-image: linear-gradient(145deg, var(--accent-secondary), var(--accent-primary));
-  color: var(--text-on-accent);
+  background: linear-gradient(150deg, var(--bg-card), var(--surface-soft));
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: var(--shadow-glow);
   flex-shrink: 0;
+  overflow: hidden;
+  transition: background-color var(--transition-speed) ease,
+    border-color var(--transition-speed) ease,
+    box-shadow var(--transition-speed) ease;
+}
+
+[data-theme='dark'] .brand-icon-box {
+  border-color: var(--border-color);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+/* Logo marks: perfectly contained inside the tile with even optical padding,
+   never stretched, cropped or blurred. */
+.brand-mark {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 4px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.brand-mark--dark {
+  display: none;
+}
+
+[data-theme='dark'] .brand-mark--light {
+  display: none;
+}
+
+[data-theme='dark'] .brand-mark--dark {
+  display: block;
 }
 
 .brand-title {

@@ -50,22 +50,29 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "WebApplication",
+          "@type": "SoftwareApplication",
           "@id": "https://atlera-timer.vercel.app/#app",
           "name": "Atlera Timer",
           "applicationCategory": "ProductivityApplication",
           "operatingSystem": "All",
           "url": "https://atlera-timer.vercel.app/",
           "description": "Premium, minimalist distraction-free productivity and study timer application featuring ambient audio and custom focus intervals.",
-          "author": {
+          "codeRepository": "https://github.com/Team-Alum/Atleratimer-TeamAlum",
+          "creator": {
             "@type": "Person",
-            "@id": "https://sudarshan.dev/#person",
+            "@id": "https://sudarshandev-llm.github.io/sudarshan-portfolio/#person",
             "name": "Sudarshan Sunil Hadmode",
-            "url": "https://sudarshan.dev/",
+            "jobTitle": "Founder of Team Alum, Full-Stack and AI Developer",
+            "url": "https://sudarshandev-llm.github.io/sudarshan-portfolio/",
             "sameAs": [
               "https://github.com/sudarshandev-llm",
               "https://instagram.com/sudarshan.css"
             ]
+          },
+          "contributor": {
+            "@type": "Person",
+            "name": "Soham Arvind Takale",
+            "alternateName": "Soham Takale"
           },
           "publisher": {
             "@type": "Organization",
@@ -82,7 +89,7 @@
             "Pomodoro interval & customizable study timer",
             "Built-in ambient soundscapes (Zen chimes, rain, white noise)",
             "Multiple ergonomic dial colour schemes, moods, comfort levels and ring effects",
-            "Zero distractions and completely client-side privacy"
+            "Local-first focus storage with optional Supabase cloud sync and session analytics"
           ]
         },
         {
@@ -128,7 +135,21 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main style="max-width:720px;margin:0 auto;padding:48px 20px;font-family:system-ui,-apple-system,sans-serif;color:#0f172a;">
+        <h1>Atlera Timer — Distraction-Free Study &amp; Focus Timer</h1>
+        <p>Atlera Timer by Team Alum is a minimalist Pomodoro study timer with timestamp-accurate countdowns, ambient Web Audio soundscapes, optional YouTube search, and focus session analytics.</p>
+        <p>Created by Sudarshan Hadmode. Contributor: Soham Takale.</p>
+        <p>
+          <a href="https://team-alum.vercel.app/">Team Alum</a> ·
+          <a href="https://pledgeon.vercel.app/">Pledgeon Study Space</a> ·
+          <a href="https://alumni-ai-teamalum.vercel.app/">Alumni AI</a> ·
+          <a href="https://sudarshandev-llm.github.io/sudarshan-portfolio/">Portfolio</a> ·
+          <a href="/privacy.html">Privacy Policy</a> ·
+          <a href="/terms.html">Terms of Use</a>
+        </p>
+      </main>
+    </div>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {

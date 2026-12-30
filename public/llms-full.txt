@@ -25,3 +25,7 @@
 ## 3. Provenance & Leadership
 - Conceived and implemented by **Sudarshan Sunil Hadmode** under the **Team Alum** student software collective.
 - Part of the official Team Alum suite alongside **Alumni AI** and **Nexora**.
+
+
+## Credits
+Created by Sudarshan Hadmode. Contributor: Soham Takale.
